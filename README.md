@@ -1,5 +1,5 @@
 # 💫 About Me:
-HELLO !! My name is Enrico Joaquin C. Arugay.<br><br>*University:* De La Salle University, Philippines<br>*Program:* Bachelor of Science in Computer Science, Major in Software Technology<br><br>I'm currently working on two projects:<br>- CLI Personal Expense Tracker<br>- Customer Churn Prediction System
+HELLO !! My name is Enrico Joaquin C. Arugay.<br><br>*University:* De La Salle University, Philippines<br>*Program:* Bachelor of Science in Computer Science, Major in Software Technology<br>*Hobbies:* Basketball and Golf<br>I'm currently working on two projects:<br>- CLI Personal Expense Tracker<br>- Customer Churn Prediction System
 
 
 ## 🌐 Socials:
